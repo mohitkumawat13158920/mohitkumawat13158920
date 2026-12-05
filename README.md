@@ -37,7 +37,7 @@ Currently learning **MERN Stack Development** and improving my web development s
   <img src="https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white">
   <img src="https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white">
 </p>
-### 📂 My Projects
+📂 My Projects
 
 **1. MK Shoes Shop**
 - E-commerce website project.
